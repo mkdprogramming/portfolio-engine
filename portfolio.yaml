@@ -1,0 +1,20 @@
+name: Md Muktadir Rahman
+title: AI Software Engineer | DevOps
+location: Dhaka, Bangladesh
+bio: AI Software Engineer and DevOps practitioner. BSc in IT. I build AI-native
+  products and ship them with Docker, CI/CD and cloud infrastructure.
+skills: [Python, FastAPI, Docker, Kubernetes, GitHub Actions, AI Agents, PostgreSQL, Linux]
+projects:
+  - name: ShopCoffee
+    description: Coffee shop ordering + POS with an AI drink recommender.
+  - name: Ship Management AI
+    description: Vessel, voyage and fuel optimisation with a local AI heuristic.
+  - name: Gov Job Portal
+    description: Bangladesh government job tracker with MCQ practice and a 40-day plan.
+experience:
+  - role: IT Manager / IT Support
+    org: AIT, Banglalink & Carga
+    period: 2024 — Present
+  - role: Freelance Digital Marketer
+    org: Fiverr
+    period: 2023 — Present
